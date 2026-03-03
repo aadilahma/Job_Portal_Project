@@ -1,0 +1,54 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="JobSeeker.master.cs" Inherits="Job_Portal_2026.JobSeeker" %>
+
+<%@ Register Src="~/Header.ascx" TagName="myhead" TagPrefix="asp1" %>
+<%@ Register Src="~/Footer.ascx" TagName="myfoot" TagPrefix="asp2" %>
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <script src="../jquery.js"></script>
+    <link href="../menu.css" rel="stylesheet" />
+    <script src="../menu.js"></script>
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <table>
+                <tr>
+                    <td>
+                        <asp1:myhead id="h1" runat="server"></asp1:myhead>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div id="menu">
+                            <ul class="menu">
+                                <li><a href="JobSeekerHome.aspx"><span>Home</span></a></li>
+                                <li class="last"><a href="../Logout.aspx"><span>Logout</span></a></li>
+                            </ul>
+                        </div>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td style="background-color: lightseagreen; height: 340px; vertical-align: top">
+                        <cernter>
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                        </asp:ContentPlaceHolder>
+                            </cernter>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <asp2:myfoot id="f1" runat="server"></asp2:myfoot>
+
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </form>
+</body>
+</html>

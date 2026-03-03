@@ -1,0 +1,57 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="JobRecruiter.master.cs" Inherits="Job_Portal_2026.JobRecruiter" %>
+
+<%@ Register Src="~/Header.ascx" TagName="myhead" TagPrefix="asp1" %>
+<%@ Register Src="~/Footer.ascx" TagName="myfoot" TagPrefix="asp2" %>
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <script src="../jquery.js"></script>
+    <link href="../menu.css" rel="stylesheet" />
+    <script src="../menu.js"></script>
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <table>
+                <tr>
+                    <td>
+                        <asp1:myhead ID="h1" runat="server"></asp1:myhead>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <div id="menu">
+                            <ul class="menu">
+                                <li><a href="JobRecruiterHome.aspx"><span>Home</span></a></li>
+                                <li><a href="JobRecruiterJobPost.aspx"><span>Job Post</span></a></li>
+                                <li><a href="JobRecruiterManageJobPostaspx.aspx"><span>Manage Job Post</span></a></li>
+
+                                <li class="last"><a href="../Logout.aspx"><span>Logout</span></a></li>
+                            </ul>
+                        </div>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td style="background-color: lightseagreen; height: 340px; vertical-align: top">
+                        <center>
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                            </asp:ContentPlaceHolder>
+                        </center>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <asp2:myfoot ID="f1" runat="server"></asp2:myfoot>
+
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </form>
+</body>
+</html>
